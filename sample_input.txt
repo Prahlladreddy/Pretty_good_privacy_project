@@ -1,0 +1,3 @@
+Hello from PGP simulator.
+This is a sample plaintext file.
+After decryption, this content should match exactly.

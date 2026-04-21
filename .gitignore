@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Generated keys and encrypted artifacts
+private_key.pem
+public_key.pem
+encrypted_message.bin
+encrypted_message_session_key.bin
+encrypted_message_metadata.json
+decrypted_output.txt
